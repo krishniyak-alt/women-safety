@@ -39,7 +39,7 @@ const Overview = () => (
       </div>
       <div className="glass-card p-6 h-40 border-accent/20 flex flex-col justify-between">
         <span className="text-sm uppercase tracking-widest text-surface/40">Safety Score</span>
-        <span className="text-5xl font-display text-safe">88%</span>
+        <span className="text-5xl font-display text-safe">75%</span>
       </div>
       <div className="glass-card p-6 h-40 border-white/10 flex flex-col justify-between">
         <span className="text-sm uppercase tracking-widest text-surface/40">Location</span>
