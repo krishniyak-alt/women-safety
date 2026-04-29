@@ -89,7 +89,7 @@ const DistressDetector = () => {
           <div className="glass-card p-6 bg-accent/5 border-accent/20">
             <h4 className="text-xs font-bold uppercase tracking-widest text-accent mb-2">Emergency Keywords</h4>
             <p className="text-[10px] text-surface/40 leading-relaxed">
-              AntiGravity is trained to recognize: "help", "stop", "leave me alone", "no please", "let me go".
+              SHEild is trained to recognize: "help", "stop", "leave me alone", "no please", "let me go".
             </p>
           </div>
         </div>

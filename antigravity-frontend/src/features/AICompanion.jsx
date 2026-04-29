@@ -6,7 +6,7 @@ import axios from 'axios';
 const AICompanion = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [messages, setMessages] = useState([
-    { role: 'ai', content: "Hello! I'm AntiGravity, your personal safety companion. How can I help you stay safe today?" }
+    { role: 'ai', content: "Hello! I'm SHEild, your personal safety companion. How can I help you stay safe today?" }
   ]);
   const [input, setInput] = useState('');
   const [isLoading, setIsLoading] = useState(false);
@@ -79,7 +79,7 @@ const AICompanion = () => {
                   <Shield size={18} />
                 </div>
                 <div>
-                  <h4 className="text-sm font-bold">AntiGravity AI</h4>
+                  <h4 className="text-sm font-bold">SHEild AI</h4>
                   <div className="flex items-center gap-1">
                     <div className="w-1.5 h-1.5 rounded-full bg-safe animate-pulse" />
                     <span className="text-[10px] text-surface/40 font-bold uppercase">Ready to protect</span>

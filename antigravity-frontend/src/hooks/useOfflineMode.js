@@ -24,7 +24,7 @@ export const useOfflineMode = () => {
 
   const triggerOfflineSOS = useCallback(() => {
     // In a real PWA, this might use background sync or pre-formatted SMS
-    const message = "EMERGENCY: SOS triggered via AntiGravity. Last known location saved.";
+    const message = "EMERGENCY: SOS triggered via SHEild. Last known location saved.";
     console.log("Offline Protocol Initialized:", message);
     alert("📶 OFFLINE MODE: SMS Protocol initialized for trusted contacts.");
   }, []);

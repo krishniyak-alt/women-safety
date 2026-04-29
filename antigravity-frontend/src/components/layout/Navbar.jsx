@@ -31,7 +31,7 @@ const Navbar = () => {
           <div className="w-10 h-10 bg-safe flex items-center justify-center rounded-xl rotate-3 group-hover:rotate-0 transition-transform">
             <Shield className="text-primary fill-current" size={24} />
           </div>
-          <span className="text-xl font-display font-extrabold tracking-tighter">ANTIGRAVITY</span>
+          <span className="text-xl font-display font-extrabold tracking-tighter">SHEild</span>
         </Link>
 
         {/* Desktop Nav */}
